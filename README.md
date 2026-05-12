@@ -12,14 +12,7 @@ The project was developed using Python libraries like Pandas, NumPy, Matplotlib,
 https://www.kaggle.com/datasets/sharmajicoder/gen-z-social-media-usage-dataset
 
 ## Outputs
-<img width="800" height="500" alt="Image" src="https://github.com/user-attachments/assets/5002fd82-3388-4de4-b0ff-e6db033d099d"/>
-<img width="1000" height="500" alt="Image" src="https://github.com/user-attachments/assets/056aa78f-2a2c-4481-8f48-2d43ff494e41" />
-<img width="800" height="500" alt="Image" src="https://github.com/user-attachments/assets/96c36a56-4a58-4fb8-88e5-f483853fd6df" />
-<img width="800" height="500" alt="Image" src="https://github.com/user-attachments/assets/c7d72890-cfc3-42de-9d2f-3280b7c926ea" />
-<img width="800" height="500" alt="Image" src="https://github.com/user-attachments/assets/8a705e01-7c13-480d-b265-43e0f271d547" />
-<img width="800" height="500" alt="Image" src="https://github.com/user-attachments/assets/7f177705-5b89-4418-a62c-2f3e095a0639" />
-<img width="1000" height="600" alt="Image" src="https://github.com/user-attachments/assets/ef1afc2b-e216-4783-aacf-a00773f5d8fe" />
-<img width="1175" height="871" alt="Image" src="https://github.com/user-attachments/assets/7840c849-a12e-422d-9905-30fbf588e29b" />
+https://github.com/Ramya-T-44/Data-cleaning-and-visualization/issues/1#issue-4428600652
 
 
 **Intern Name** : * TADEPALLI R N V SAI RAMYA *
